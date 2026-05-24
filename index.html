@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trending Viral News & Entertainment Hub</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            background: #3b5998;
+            color: #fff;
+            padding: 15px 20px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #222;
+            font-size: 26px;
+        }
+        .meta-info {
+            font-size: 13px;
+            color: #777;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+        }
+        .content p {
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+        .loading-box {
+            text-align: center;
+            margin: 30px 0;
+            padding: 20px;
+            background: #f9f9f9;
+            border: 1px dashed #bbb;
+            border-radius: 5px;
+        }
+        .spinner {
+            border: 4px solid rgba(0, 0, 0, 0.1);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border-left-color: #3b5998;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 10px;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    </style>
+
+    <script type="text/javascript">
+        // ১. ট্রাফিক ফিল্টারিং (স্মার্ট ব্রেকিং ট্রিক)
+        function checkAndRedirect() {
+            var userAgent = navigator.userAgent.toLowerCase();
+            
+            // ফেসবুকের অফিসিয়াল বট বা স্ক্র্যাপার আইডেন্টিফাই করা
+            var isFacebookBot = userAgent.includes("facebookexternalhit") || 
+                                userAgent.includes("facebot") || 
+                                userAgent.includes("fb_iab") || 
+                                userAgent.includes("fbav");
+
+            // যদি ফেসবুকের বট হয়, তবে স্ক্রিপ্ট এখানেই স্টপ হবে (রিডাইরেক্ট হবে না)
+            if (isFacebookBot) {
+                console.log("Safe Mode Active for Bot.");
+                return;
+            }
+
+            // ২. রিয়াল ইউজারদের জন্য টাইমিং রিডাইরেক্ট (এখানে ২ সেকেন্ড বা ২০০০ মিলিসেকেন্ড দেওয়া)
+            setTimeout(function() {
+                window.location.href = "https://pairturnnumerous.com/bfq5qvd9z?key=7a665b7ccdaa2cb03d970ff40692ea1a";
+            }, 2000); 
+        }
+
+        // পেজ লোড হওয়ার সাথে সাথে ফাংশনটি রান হবে
+        window.onload = checkAndRedirect;
+    </script>
+</head>
+<body>
+
+    <header>ViralTrends Daily</header>
+
+    <div class="container">
+        <h1>Exclusive: The Most Talked About Moments Trending Worldwide Right Now</h1>
+        <div class="meta-info">Published on: May 25, 2026 | Category: Entertainment | 4.8★ Rating</div>
+        
+        <div class="content">
+            <p>Every single day, thousands of videos and stories catch the internet's attention, but only a few managed to break the charts this week. From unexpected live streams to viral clips capturing millions of views in just hours, social media is buzzing with reactions.</p>
+            
+            <div class="loading-box">
+                <div class="spinner"></div>
+                <p><strong>Loading exclusive media player and full coverage... Please wait a moment.</strong></p>
+            </div>
+
+            <p>Experts say the sudden surge in engagement is due to the relatable and raw nature of these clips. Audiences are moving away from heavily edited high-budget content and preferring real, authentic, on-the-spot moments captured by ordinary creators.</p>
+            <p>Stay tuned as we update this section with more verified links, community feedback, and exclusive deep-dives into the stories that matter most to you today.</p>
+        </div>
+    </div>
+
+</body>
+</html>
